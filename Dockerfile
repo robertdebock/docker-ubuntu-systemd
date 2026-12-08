@@ -1,7 +1,7 @@
-FROM ubuntu:noble
+FROM ubuntu:resolute
 
 LABEL maintainer="Robert de Bock <robert@meinit.nl>"
-LABEL build_date="2024-04-25"
+LABEL build_date="2026-12-08"
 
 ENV container docker
 
